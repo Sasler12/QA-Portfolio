@@ -23,7 +23,7 @@
 
 Предпросмотр:
 
-![Checklist](Checklists/Checklist_01.png)
+![Checklist](Checklists/checklist_page_1.png)
 
 Файлы:
 
@@ -47,7 +47,7 @@
 
 Предпросмотр:
 
-![Test Cases](Test%20Cases/TestCases_01.png)
+![Test Cases](TestCases/TestCases_01.png)
 
 Файлы:
 
@@ -68,7 +68,7 @@
 
 Предпросмотр:
 
-![Bug Reports](Bug%20Reports/Henderson_Bug_Reports.png)
+![Bug Reports](BugReports/Henderson_Bug_Reports.png)
 
 Файлы:
 
